@@ -1,0 +1,161 @@
+body {
+    background: linear-gradient(135deg, #0f0c29, #ba3026, #24243e);
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 30px;
+}
+
+h2 {
+    text-align: center;
+    color: #00fff7;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+a {
+    color: #00fff7;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ff00ff;
+    text-shadow: 0 0 5px #ff00ff, 0 0 10px #00fff7;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    box-shadow: 0 0 20px #00fff7;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #00fff7;
+}
+
+th {
+    background: rgba(0, 255, 247, 0.2);
+    color: #00fff7;
+}
+
+tr:hover {
+    background: rgba(255, 0, 255, 0.2);
+}
+
+.paginador {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.paginador a {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid #00fff7;
+    transition: 0.3s;
+}
+
+.paginador a:hover {
+    background: #00fff7;
+    color: #000;
+    box-shadow: 0 0 10px #00fff7, 0 0 20px #ff00ff inset;
+}
+
+.paginador a.activo {
+    background: #ff00ff;
+    color: #000;
+    border-color: #ff00ff;
+    box-shadow: 0 0 10px #ff00ff, 0 0 20px #00fff7 inset;
+}
+
+.boton-neon {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 15px;
+    background: #00fff7;
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px #00fff7;
+}
+
+.boton-neon:hover {
+    transform: scale(1.1);
+}
+
+.accion {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+    transition: all 0.3s ease;
+    margin: 2px;
+    box-shadow: 0 0 10px #00fff7, 0 0 20px #ff00ff inset;
+}
+
+.accion.reaccionar {
+    background: #00fff7;
+}
+
+.accion.reaccionar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #00fff7, 0 0 40px #ff00ff inset;
+}
+
+.accion.editar {
+    background: #ff00ff;
+}
+
+.accion.editar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff00ff, 0 0 40px #00fff7 inset;
+}
+
+.accion.eliminar {
+    background: #ff3333;
+}
+
+.accion.eliminar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff3333, 0 0 40px #ff00ff inset;
+}
+
+.nivel-bajo {
+    background: #ff3b3b;
+    color: white;
+    font-weight: bold;
+    animation: alerta 0.8s infinite alternate;
+}
+
+.barra-superior {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.filtro-form {
+    display: flex;
+    gap: 5px;
+}
+
+.nivel-bajo {
+    background: #ff3b3b;
+    color: white;
+    font-weight: bold;
+}
+
